@@ -2,6 +2,8 @@
 
 A coding agent for Claude Code and other tools: a `coding` worker, a read-only `reviewer`, and the plan, build, verify, review and ship skills they use. It works on its own. Each skill is tagged by how likely it is to survive better models.
 
+Vision: [Roles and skills that matter for software engineers going forward](VISION.md).
+
 Pair it with [JarvisAIGeorge](https://github.com/georgewangyu/JarvisAIGeorge) for the manager and fleet.
 
 ## Install
